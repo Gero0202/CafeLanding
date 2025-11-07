@@ -16,8 +16,8 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Cafe",
-  description: "",
+  title: "MOOD Coffee",
+  description: "Café hecho para disfrutar el momento.",
 };
 
 export default function RootLayout({
