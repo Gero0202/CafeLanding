@@ -1,0 +1,73 @@
+.hero {
+  height: 100vh;
+  min-height: 700px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(#f8f3ed88, #fff9f5);
+  background-image: url('https://images.pexels.com/photos/324028/pexels-photo-324028.jpeg?cs=srgb&dl=pexels-chevanon-324028.jpg&fm=jpg');
+  background-size: cover;
+  background-position: center;
+   background-attachment: fixed; 
+  text-align: center;
+  color: #3b2f2f;
+  padding: 0 1rem;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(248, 243, 237, 0.422);
+  backdrop-filter: blur(2px);
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  letter-spacing: 6px;
+  z-index: 1;
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.texts {
+  z-index: 1;
+  position: relative;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  line-height: 1.1;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.subtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.18rem;
+  color: #3B2F2F;
+  margin-bottom: 2rem;
+}
+
+.cta {
+  display: inline-block;
+  background: #a07c5a;
+  color: #fff;
+  padding: 0.75rem 1.8rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.cta:hover {
+  background: #8d6442;
+  transform: translateY(-3px);
+}
