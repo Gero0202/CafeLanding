@@ -1,6 +1,8 @@
 .hero {
-  height: 100vh;
-  min-height: 700px;
+  min-height: 100dvh;
+  min-height: 100vh;
+  background-attachment: scroll;
+  /* min-height: 700px; */
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -9,7 +11,7 @@
   background-image: url('https://images.pexels.com/photos/324028/pexels-photo-324028.jpeg?cs=srgb&dl=pexels-chevanon-324028.jpg&fm=jpg');
   background-size: cover;
   background-position: center;
-   background-attachment: fixed; 
+  overflow: hidden;
   text-align: center;
   color: #3b2f2f;
   padding: 0 1rem;
@@ -23,6 +25,14 @@
   background: rgba(248, 243, 237, 0.422);
   backdrop-filter: blur(2px);
 }
+
+/* FORZAR comportamiento móvil (si algun navegador insiste) */
+/* @media (pointer: coarse), (max-width: 900px) {
+  .hero {
+    background-attachment: scroll !important;
+    background-position: center center;
+  }
+} */
 
 .logo {
   font-family: 'Playfair Display', serif;

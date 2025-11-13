@@ -11,10 +11,14 @@ export default function Home() {
   return (
     <>
       <Landing />
-      <Products/>
-      <Experience/>
-      <About/>
-      <Location/>
+      <Products />
+
+      <div className={styles["bg-container"]}>
+        <Experience />
+        <About />
+        <Location />
+      </div>
+
       <Footer />
     </>
   );

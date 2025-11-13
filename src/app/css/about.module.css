@@ -7,6 +7,7 @@
   background-color: #F8F3ED;
   color: #3b2f2f;
   flex-wrap: wrap;
+  overflow: hidden;
 }
 
 

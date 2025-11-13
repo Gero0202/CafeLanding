@@ -7,6 +7,8 @@
     justify-content: center;
 }
 
+
+
 .container {
     max-width: 1100px;
     margin: 0 auto;
@@ -103,4 +105,16 @@
     .socials {
         justify-content: center;
     }
+}
+
+@media only screen and (max-width: 768px) {
+  .locationSection{
+    padding-top: 180px;
+    padding-bottom: 130px;
+    background-color: #c89f7b;
+  }
+
+  .container{
+     border-radius: 0;
+  }
 }

@@ -9,6 +9,20 @@
   overflow: hidden;
 }
 
+@media only screen and (max-width: 768px) {
+  .experienceSection {
+    position: relative;
+    background-image: url("https://i.pinimg.com/736x/92/97/bf/9297bf9c83bc76bab6ccd13ff6c664de.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: scroll;
+    background-color: rgba(248, 243, 237, 0.589);
+    background-blend-mode: overlay;
+   
+  }
+}
+
 .overlay {
   position: absolute;
   inset: 0;

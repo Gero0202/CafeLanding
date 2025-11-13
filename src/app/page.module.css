@@ -1,0 +1,17 @@
+ .bg-container {
+  position: relative;
+  background-image: url("/fondosegundo.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-color: rgba(248, 243, 237, 0.4);
+  background-blend-mode: overlay;
+} 
+
+@media only screen and (max-width: 768px) {
+  .bg-container {
+    background-image: none;
+  }
+}
+
+

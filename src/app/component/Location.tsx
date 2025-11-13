@@ -9,7 +9,7 @@ export default function Location() {
         <section className={styles.locationSection}>
             <motion.div
                 className={styles.container}
-                initial={{ opacity: 0, y: 40 }}
+                initial={{ opacity: 0, y: 0 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8 }}
                 viewport={{ once: true, amount: 0.3 }}
