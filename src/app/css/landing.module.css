@@ -1,6 +1,6 @@
 .hero {
-  min-height: 100dvh;
-  min-height: 100vh;
+  
+  height: 100svh;
   background-attachment: scroll;
   /* min-height: 700px; */
   display: flex;

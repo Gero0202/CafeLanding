@@ -19,7 +19,9 @@
     background-attachment: scroll;
     background-color: rgba(248, 243, 237, 0.589);
     background-blend-mode: overlay;
-   
+    object-fit: contain;
+    height: 100vh;
+    max-width: 100%;
   }
 }
 

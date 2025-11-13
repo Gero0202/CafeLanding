@@ -47,7 +47,7 @@ export default function Products() {
             className={styles.card}
             initial={{ opacity: 0, y: 40, rotate: -2 }}
             whileInView={{ opacity: 1, y: 0, rotate: 0 }}
-            transition={{ duration: 0.6, delay: i * 0.2 }}
+            transition={{ duration: 0.6, delay: i * 0.1 }}
             viewport={{ once: true }}
           >
             <div className={styles.imageWrapper}>

@@ -11,7 +11,7 @@ export default function Location() {
                 className={styles.container}
                 initial={{ opacity: 0, y: 0 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8 }}
+                transition={{ duration: 0.4 }}
                 viewport={{ once: true, amount: 0.3 }}
             >
                 <div className={styles.mapWrapper}>
